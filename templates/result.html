@@ -29,6 +29,12 @@ font-weight:bold;
 margin:20px;
 }
 
+.detail{
+color:#333;
+font-size:18px;
+margin:8px;
+}
+
 .fraud{
 color:red;
 font-size:26px;
@@ -65,6 +71,9 @@ margin:5px;
 ✅ {{prediction}}
 </div>
 {% endif %}
+
+<div class="detail">Fraud probability: {{probability}}%</div>
+<div class="detail">Risk level: {{risk}}</div>
 
 <br>
 
